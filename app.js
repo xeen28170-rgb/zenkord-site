@@ -221,7 +221,7 @@
       apply({ downloads, releases: tagged.length, version: tagged[0]?.tag_name });
     } catch {}
     try {
-      const r = await fetch("https://discord.com/api/v10/invites/X3GpHjUNBd?with_counts=true");
+      const r = await fetch("https://discord.com/api/v10/invites/46VwuBgasF?with_counts=true");
       if (!r.ok) throw 0;
       const j = await r.json();
       apply({ online: j.approximate_presence_count, members: j.approximate_member_count });
