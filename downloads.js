@@ -59,7 +59,7 @@
   }
 
   // Avant le premier téléchargement de la visite, on propose de rejoindre le Discord.
-  const INVITE = "https://discord.gg/X3GpHjUNBd";
+  const INVITE = "https://discord.gg/46VwuBgasF";
   let asked = false, pendingUrl = null, lastFocus = null;
   const dlg = document.createElement("div");
   dlg.className = "dlg";

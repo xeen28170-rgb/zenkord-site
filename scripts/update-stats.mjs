@@ -1,7 +1,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 
 const REPO = "xeen28170-rgb/zenkord";
-const INVITE = "X3GpHjUNBd";
+const INVITE = "46VwuBgasF";
 const COUNTER = "https://zenkord-counter.zenkord.workers.dev/stats";
 const OUT = new URL("../stats.json", import.meta.url);
 const RELEASES_OUT = new URL("../releases.json", import.meta.url);
