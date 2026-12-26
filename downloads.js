@@ -1,6 +1,7 @@
 (() => {
   const PLATFORMS = [
     { id: "win", title: "Windows", sub: "Installeur .exe", test: /^Zenkord-Installer\.exe$/i, icon: "win", main: true, stable: "Zenkord-Installer.exe" },
+    { id: "win-canary", title: "Discord Canary", sub: "Windows, à choisir dans l'installeur", test: /^Zenkord-Installer\.exe$/i, icon: "win", stable: "Zenkord-Installer.exe" },
     { id: "mac-arm", title: "macOS", sub: "Apple Silicon (M1 et +)", test: /mac-arm64\.dmg$/i, icon: "mac" },
     { id: "mac-x64", title: "macOS", sub: "Intel", test: /mac-x64\.dmg$/i, icon: "mac" },
     { id: "chrome", title: "Chrome & Edge", sub: "Extension navigateur", test: /chrome\.zip$/i, icon: "chrome", stable: "Zenkord-Chrome.zip" },
