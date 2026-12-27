@@ -10,7 +10,7 @@
         "name": "zenkord-1.24.1-mac-arm64.dmg",
         "url": "https://github.com/xeen28170-rgb/zenkord/releases/download/v1.24.1/zenkord-1.24.1-mac-arm64.dmg",
         "size": 166900447,
-        "downloads": 0
+        "downloads": 1
       },
       {
         "name": "zenkord-1.24.1-mac-arm64.zip",
@@ -22,7 +22,7 @@
         "name": "zenkord-1.24.1-mac-x64.dmg",
         "url": "https://github.com/xeen28170-rgb/zenkord/releases/download/v1.24.1/zenkord-1.24.1-mac-x64.dmg",
         "size": 172362484,
-        "downloads": 0
+        "downloads": 1
       },
       {
         "name": "zenkord-1.24.1-mac-x64.zip",
@@ -46,7 +46,7 @@
         "name": "Zenkord-Installer.exe",
         "url": "https://github.com/xeen28170-rgb/zenkord/releases/download/v1.24.1/Zenkord-Installer.exe",
         "size": 72334043,
-        "downloads": 1
+        "downloads": 2
       },
       {
         "name": "Zenkord.user.js",
